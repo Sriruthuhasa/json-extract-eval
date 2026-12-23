@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "json-extract-eval"
+version = "0.1.0"
+description = "Field-level precision, recall and F1 for LLM structured (JSON) extraction, offline"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Sri Ruthuhasa Komma"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+json-extract-eval = "json_extract_eval.cli:main"
+
+[tool.setuptools]
+packages = ["json_extract_eval"]
